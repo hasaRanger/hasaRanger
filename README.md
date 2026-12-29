@@ -19,9 +19,9 @@ I value clean, maintainable code and focus on building software that solves real
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=hasaranger&theme=github-dark&mode=dark" alt="Nadeesha Hasaranga's GitHub Trophies" />
 </p>
-<p align="center">
+<!-- <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=hasaranger&theme=github-dark&mode=dark" alt="hasaranger's Activity Graph" />
-</p>
+</p> -->
 
 ## 🛠️ Languages & Tools
 
